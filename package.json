@@ -9,9 +9,15 @@
     "import": "node ./contentful/import.js"
   },
   "dependencies": {
+    "@libsql/client": "^0.17.2",
+    "@prisma/adapter-libsql": "^7.7.0",
+    "@prisma/client": "^7.7.0",
+    "@zxing/browser": "^0.1.5",
+    "@zxing/library": "^0.21.3",
     "contentful": "^10.0.0",
     "markdown-to-jsx": "^7.4.7",
     "next": "^16.0.8",
+    "prisma": "^7.7.0",
     "react": "^19.2.1",
     "react-dom": "^19.2.1"
   },
